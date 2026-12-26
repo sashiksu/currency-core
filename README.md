@@ -243,7 +243,7 @@ safeGetSymbol("XYZ"); // undefined
 ### `CurrencyCode`, `CurrencyType`, `CurrencyStatus`
 
 ```ts
-type CurrencyCode = "USD" | "EUR" | "JPY" | "GBP" | /* ...all active ISO 4217... */ | "BTC" | "ETH" | /* ...top-50 crypto... */ | "DEM" | "HRK" | /* ...30 historical... */;
+type CurrencyCode = "USD" | "EUR" | "JPY" | "GBP" | /* ...all active ISO 4217... */ | "BTC" | "ETH" | /* ...top-50 crypto... */ | "DEM" | "HRK" | /* ...32 historical... */;
 type CurrencyType = "fiat" | "crypto" | "metal";
 type CurrencyStatus = "active" | "historical";
 ```
@@ -307,7 +307,7 @@ The dataset covers the full set of active ISO 4217 fiat currencies plus the top 
 
 - **~155 active fiat** currencies across every ISO 4217 maintenance-agency-recognized region, including the supranational currencies (`EUR`, `XOF`, `XAF`, `XCD`, `XPF`, `XCG`).
 - **50 cryptocurrencies** by market capitalization (`BTC`, `ETH`, stablecoins, major layer-1s and DeFi tokens) with `chain` identifiers. Display decimals are capped at 8 because the format / parse path is JS-Number based; on-chain integer arithmetic should use a BigInt library.
-- **30 historical (withdrawn)** ISO 4217 currencies covering the twelve original Eurozone predecessors, the seven later Eurozone joiners, and notable redenominations across the post-Soviet, ex-Yugoslav, and emerging-market transitions (old Turkish lira, Romanian leu, Mozambican metical, Zimbabwe dollar, Belarusian ruble, Bulgarian lev, Afghan afghani, Angolan kwanza reajustado, plus the European Currency Unit basket that became `EUR`).
+- **32 historical (withdrawn)** ISO 4217 currencies covering the twelve original Eurozone predecessors, the eight later Eurozone joiners, and notable redenominations across the post-Soviet, ex-Yugoslav, and emerging-market transitions (old Turkish lira, Romanian leu, Mozambican metical, Zimbabwe dollar, Belarusian ruble, Bulgarian lev, Afghan afghani, Angolan kwanza reajustado, plus the European Currency Unit basket that became `EUR`).
 
 `CurrencyCode` is a literal union of every shipped code, regenerated from the dataset by `scripts/codegen-codes.ts` (see `src/codes.ts`). When records are added or removed, CI's `npm run codegen:check` keeps the union in sync.
 
@@ -324,7 +324,7 @@ Every record's shape conforms to the `Currency` interface shown above. Field-lev
 - Validation predicates: `isValidCode` (type-narrowing), `isCryptocurrency`, `isHistorical`
 - Listing helpers: `listCrypto`, `listHistorical`
 - `format`, `parse`, `toMinor`, `fromMinor` backed by `Intl.NumberFormat` with graceful fallback and property-based round-trip tests
-- Full active ISO 4217 fiat dataset (~155 records), top-50 cryptocurrencies, and 30 historical (withdrawn) currencies
+- Full active ISO 4217 fiat dataset (~155 records), top-50 cryptocurrencies, and 32 historical (withdrawn) currencies
 - `CurrencyCode` literal union codegen'd from the dataset, with CI drift check
 - Per-currency tree-shake entries: `import { USD } from "currency-core/currencies/USD"` pulls in only USD's record, codegen'd from the dataset for all 237 codes
 - Compatibility subpaths so migrations stay one-line: `currency-core/compat/symbol-map`, `currency-core/compat/codes`, `currency-core/compat/exponent-map`

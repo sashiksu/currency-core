@@ -18,6 +18,8 @@ export const BGN: Currency = {
   "countries": [
     "BG",
   ],
-  "status": "active",
+  "status": "historical",
+  "withdrawnDate": "2026-01-01",
+  "successor": "EUR",
   "type": "fiat",
 };

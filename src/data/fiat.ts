@@ -38,7 +38,6 @@ export const fiat: readonly Currency[] = [
   { code: "BAM", numericCode: 977, name: "Bosnia and Herzegovina Convertible Mark", symbol: "KM", symbols: ["KM"], decimals: 2, rounding: 1, countries: ["BA"], status: "active", type: "fiat" },
   { code: "BBD", numericCode: 52, name: "Barbadian Dollar", symbol: "$", symbols: ["$", "Bds$"], decimals: 2, rounding: 1, units: { major: "dollar", minor: "cent" }, countries: ["BB"], status: "active", type: "fiat" },
   { code: "BDT", numericCode: 50, name: "Bangladeshi Taka", symbol: "৳", symbols: ["৳", "Tk"], decimals: 2, rounding: 1, countries: ["BD"], status: "active", type: "fiat", unicodeCodepoint: "U+09F3" },
-  { code: "BGN", numericCode: 975, name: "Bulgarian Lev", symbol: "лв", symbols: ["лв", "lv"], decimals: 2, rounding: 1, countries: ["BG"], status: "active", type: "fiat" },
   { code: "BHD", numericCode: 48, name: "Bahraini Dinar", symbol: "ب.د", symbols: ["ب.د", "BD"], decimals: 3, rounding: 1, countries: ["BH"], status: "active", type: "fiat" },
   { code: "BIF", numericCode: 108, name: "Burundian Franc", symbol: "Fr", symbols: ["Fr", "FBu"], decimals: 0, rounding: 1, countries: ["BI"], status: "active", type: "fiat" },
   { code: "BMD", numericCode: 60, name: "Bermudian Dollar", symbol: "$", symbols: ["$", "BD$"], decimals: 2, rounding: 1, units: { major: "dollar", minor: "cent" }, countries: ["BM"], status: "active", type: "fiat" },
@@ -77,7 +76,7 @@ export const fiat: readonly Currency[] = [
     rounding: 1,
     units: { major: "euro", minor: "cent" },
     countries: [
-      "AD", "AT", "BE", "CY", "DE", "EE", "ES", "FI", "FR",
+      "AD", "AT", "BE", "BG", "CY", "DE", "EE", "ES", "FI", "FR",
       "GR", "HR", "IE", "IT", "LT", "LU", "LV", "MC", "ME",
       "MT", "NL", "PT", "SI", "SK", "SM", "VA", "XK",
     ],
