@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file. The format 
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-27
+
 ### Fixed
 
 - Bulgaria now resolves to `EUR`, which it adopted on 2026-01-01. `BGN` moves to the historical dataset with `withdrawnDate: "2026-01-01"` and `successor: "EUR"`, and `EUR.countries` includes `BG`. `getCurrency("BGN")` still returns the record. ([#2](https://github.com/sashiksu/currency-core/issues/2))
