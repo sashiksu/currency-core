@@ -39,7 +39,7 @@ export function Hero() {
       <div className={styles.copy}>
         <span className={styles.eyebrow}>Try it live</span>
         <h1>
-          Look up <em>236 currencies</em> in one drop-in package.
+          Look up <em>237 currencies</em> in one drop-in package.
         </h1>
         <p className={styles.lede}>
           Symbols, ISO codes, decimals, and country mappings for every active

@@ -1,7 +1,7 @@
 import { ThemeToggle } from "./ThemeToggle";
 import styles from "./Navbar.module.scss";
 
-const VERSION = "1.0.0-rc.0";
+const VERSION = "1.0.1";
 
 export function Navbar() {
   return (
