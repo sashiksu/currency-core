@@ -40,6 +40,10 @@ describe("getCurrencyByCountry", () => {
     expect(getCurrencyByCountry("DE")?.code).toBe("EUR");
   });
 
+  test("returns EUR for country code 'BG' (joined the Eurozone 2026-01-01)", () => {
+    expect(getCurrencyByCountry("BG")?.code).toBe("EUR");
+  });
+
   test("normalizes lowercase input", () => {
     expect(getCurrencyByCountry("us")?.code).toBe("USD");
   });
@@ -80,6 +84,10 @@ describe("getCurrencyByLocale", () => {
 
   test("returns EUR for locale 'de-DE'", () => {
     expect(getCurrencyByLocale("de-DE")?.code).toBe("EUR");
+  });
+
+  test("returns EUR for locale 'bg-BG'", () => {
+    expect(getCurrencyByLocale("bg-BG")?.code).toBe("EUR");
   });
 
   test("returns undefined for locale without region subtag", () => {
@@ -139,6 +147,14 @@ describe("isCryptocurrency", () => {
 describe("isHistorical", () => {
   test("returns true for historical HRK", () => {
     expect(isHistorical("HRK")).toBe(true);
+  });
+
+  test("marks BGN as withdrawn in favour of EUR", () => {
+    expect(isHistorical("BGN")).toBe(true);
+    expect(getCurrency("BGN")).toMatchObject({
+      withdrawnDate: "2026-01-01",
+      successor: "EUR",
+    });
   });
 
   test("returns false for active USD", () => {

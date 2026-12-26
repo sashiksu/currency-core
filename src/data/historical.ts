@@ -1,7 +1,7 @@
 // src/data/historical.ts
 //
-// ISO 4217 historical (withdrawn) currencies — 30 records covering the
-// twelve original Eurozone predecessors, seven later Eurozone joiners, the
+// ISO 4217 historical (withdrawn) currencies — 32 records covering the
+// twelve original Eurozone predecessors, eight later Eurozone joiners, the
 // post-Soviet / ex-Yugoslav transitions, and several notable redenominations
 // (old Romanian leu, old Turkish lira, old Mozambican metical, old Zimbabwe
 // dollar, old Afghan afghani, old Angolan kwanza, old Belarusian ruble, old
@@ -225,7 +225,7 @@ export const historical: readonly Currency[] = [
     htmlEntity: "&#8367;",
     unicodeCodepoint: "U+20AF",
   },
-  // ---- Later Eurozone joiners (7).
+  // ---- Later Eurozone joiners (8).
   {
     code: "SIT",
     numericCode: 705,
@@ -326,6 +326,20 @@ export const historical: readonly Currency[] = [
     countries: ["LT"],
     status: "historical",
     withdrawnDate: "2015-01-15",
+    successor: "EUR",
+    type: "fiat",
+  },
+  {
+    code: "BGN",
+    numericCode: 975,
+    name: "Bulgarian Lev",
+    symbol: "лв",
+    symbols: ["лв", "lv"],
+    decimals: 2,
+    rounding: 1,
+    countries: ["BG"],
+    status: "historical",
+    withdrawnDate: "2026-01-01",
     successor: "EUR",
     type: "fiat",
   },

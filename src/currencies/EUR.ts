@@ -22,6 +22,7 @@ export const EUR: Currency = {
     "AD",
     "AT",
     "BE",
+    "BG",
     "CY",
     "DE",
     "EE",
