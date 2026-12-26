@@ -31,13 +31,10 @@ These are targets, not contractual commitments — we'll do our best to meet or 
 
 ## Supported versions
 
-| Version             | Status                                  |
-| ------------------- | --------------------------------------- |
-| `1.0.0-alpha.x`     | ✅ Supported during the v1.0 alpha cycle |
-| `< 1.0.0-alpha.x`   | Not applicable (pre-publish, `release/1.0.0` branch only) |
-| Older majors        | None yet                                |
-
-Once `1.0.0` GA ships, this table will be updated to list the supported stable major(s) and the wind-down policy for the alpha line.
+| Version | Status |
+| ------- | ------ |
+| `1.x` | ✅ Supported. Fixes ship in the latest `1.x` release. |
+| `1.0.0` pre-releases (`alpha`, `beta`, `rc`) | Not supported. Please upgrade to the latest `1.x`. |
 
 ## Scope — what counts as a security vulnerability
 

@@ -12,7 +12,7 @@ const FAQS: FaqItem[] = [
     id: "scope",
     question: "Which currencies are included?",
     answer:
-      "Every active ISO 4217 fiat currency (~155 records), the top cryptocurrencies by market cap, and a curated list of historical/withdrawn currencies (eurozone predecessors, ex-Yugoslav, post-Soviet redenominations). Total currently 236 records — see the browser table above for the full set.",
+      "Every active ISO 4217 fiat currency (~155 records), the top cryptocurrencies by market cap, and a curated list of historical/withdrawn currencies (eurozone predecessors, ex-Yugoslav, post-Soviet redenominations). Total currently 237 records — see the browser table above for the full set.",
   },
   {
     id: "decimals-cap",

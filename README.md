@@ -10,7 +10,7 @@ A TypeScript-first ISO 4217 + cryptocurrency dataset and lookup library — symb
 [![Zero dependencies](https://img.shields.io/badge/dependencies-zero-brightgreen)](./package.json)
 [![ESM + CJS](https://img.shields.io/badge/bundle-ESM%20%2B%20CJS-blueviolet)](./package.json)
 
-> Status: v1.0.0 — stable public API. Semantic versioning from this point: minor releases add capabilities, patches refine data and types, breaking changes wait for the next major.
+> Status: v1.x — stable public API. Semantic versioning from this point: minor releases add capabilities, patches refine data and types, breaking changes wait for the next major.
 
 🎮 **Try every API in the browser:** **[sashiksu.github.io/currency-core](https://sashiksu.github.io/currency-core/)** — live code lookup, locale-aware format playground, country↔currency explorer, 237-row currency browser, symbol disambiguator, and a CodeMirror playground that runs against the published library.
 
